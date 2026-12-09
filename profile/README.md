@@ -7,8 +7,6 @@
   </a>
 </p>
 
-<h1 align="center">Aptly Technology Corporation</h1>
-
 <p align="center">
   <b>Your trusted AI one-stop shop, from AI datacenter infrastructure to AI applications.</b>
 </p>
@@ -25,20 +23,32 @@ Aptly Technology is an AI infrastructure company based in Washington State, USA.
 
 ## What we do
 
-**GPU datacenter buildout and support**
-Design validation, racking, cabling, power-up and burn-in at hyperscale, InfiniBand and Ethernet integration, and 24×7 operations, upgrades and benchmarking.
+**[AI Datacenter Buildout & Support](https://www.aptlytech.com/services/ai-datacenter-buildout-support/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Design validation, racking, cabling, power-up and burn-in of GPU datacenters at hyperscale, InfiniBand and Ethernet integration, and 24×7 operations, upgrades and benchmarking.
 
-**AI workload deployment and optimization**
+**[Forward-Deployed AI Engineering (FDE)](https://www.aptlytech.com/services/forward-deployed-ai-engineering-services/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Engineers embedded with your team to build custom AI applications and move them to production, with MLOps and CI/CD pipelines, governance and compliance built in, and work to cut hallucinations and raise accuracy.
+
+**[AI Workload Deployment & Optimization](https://www.aptlytech.com/services/ai-workload-deployment-services/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
 Training and inference setup across GPU clusters, throughput, latency and cost tuning, and utilization monitoring to find idle or stranded GPUs.
 
-**Forward-deployed AI engineering**
-Custom AI applications built with your domain experts, with MLOps and CI/CD pipelines, safety and governance built in, and work to cut hallucinations and raise accuracy.
+**[Enterprise IT Infrastructure Services](https://www.aptlytech.com/services/enterprise-it-infrastructure-services/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Hybrid and private cloud strategy, server hardware and virtualization, networking, storage and compute, backup and disaster recovery, and monitoring and management tools.
 
-**Cloud and enterprise infrastructure**
-Cloud migration and modernization (including VMware to Azure), managed cloud operations, networking, storage, backup and disaster recovery, and security and identity management.
+**[Cloud Infrastructure Operations](https://www.aptlytech.com/services/cloud-infrastructure-operations/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Cloud migration, re-architecting and modernization, plus managed operations and customer support, backed by our Microsoft Solution Partner expertise.
 
-**AptlyStar.ai**
-Our platform for building GenAI agents.
+**[VMware Migration to Azure](https://www.aptlytech.com/services/vmware-to-avs-migration-service-aptly/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Moving VMware workloads to Azure VMware Solution (AVS) with planning, migration and integration into your Azure environment.
+
+**[AI Security](https://www.aptlytech.com/services/cloud-security-services/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Identity and access management, end-to-end network security, security groups and policies, logging and monitoring, data loss prevention, encryption, and data governance and compliance.
+
+**[Technical Consultancy](https://www.aptlytech.com/services/technical-consultancy/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
+Expert guidance on complex technical challenges, architecture decisions and process improvement.
+
+**[AptlyStar.ai (GenAI Agents)](https://aptlystar.ai/)**  
+Our secure, enterprise-ready platform to build, train and launch AI agents.
 
 ## Certifications
 
