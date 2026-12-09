@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://www.aptlytech.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/aptly-logo-dark.png">
+      <img src="./assets/aptly-logo-light.png" alt="Aptly Technology" width="320">
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Aptly Technology Corporation</h1>
 
 <p align="center">
