@@ -47,9 +47,6 @@ Identity and access management, end-to-end network security, security groups and
 **[Technical Consultancy](https://www.aptlytech.com/services/technical-consultancy/?utm_source=github&utm_medium=referral&utm_campaign=org_profile)**  
 Expert guidance on complex technical challenges, architecture decisions and process improvement.
 
-**[AptlyStar.ai (GenAI Agents)](https://aptlystar.ai/)**  
-Our secure, enterprise-ready platform to build, train and launch AI agents.
-
 ## Certifications
 
 ISO/IEC 42001 · ISO/IEC 27001 · SOC 2
